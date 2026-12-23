@@ -1,9 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <defs>
-    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#00f0ff"/>
-      <stop offset="100%" style="stop-color:#a855f7"/>
-    </linearGradient>
-  </defs>
-  <text x="50" y="70" font-family="sans-serif" font-weight="900" font-size="60" text-anchor="middle" fill="url(#g)">FB</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#ffc400"/>
+  <path d="M10 18h13v-7h18v7h13v35H10z" fill="#0f2140"/>
+  <path d="M17 38v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15" stroke="#ffc400" stroke-width="2.4"/>
 </svg>
