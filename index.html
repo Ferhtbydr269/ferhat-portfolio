@@ -1,26 +1,399 @@
-<!DOCTYPE html>
-<html lang="tr" class="dark">
+<!doctype html>
+<html lang="tr">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
-    <title>Ferhat Baydır — Network Engineer & Portfolio</title>
-    <meta name="description" content="Ferhat Baydır - Network Engineer Intern Candidate, Computer Engineering Student. TCP/IP, VLAN, OSPF, Cisco IOS, Python Network Automation (Netmiko). Kurumsal IT/Network stajı arıyor." />
-    <meta name="keywords" content="Ferhat Baydır, network engineer, network staj, CCNA, Cisco, Python Netmiko, network automation, VLAN, OSPF, bilgisayar mühendisliği, IT staj, portfolio" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ferhat Baydır | Network ve IT stajyer adayı</title>
+    <meta name="description" content="Manisa Celal Bayar Üniversitesi bilgisayar mühendisliği 4. sınıf öğrencisi. 48 CCNA lab'ı, IT/OT fabrika ağı tasarımı, Python otomasyonu. Şubat–Haziran 2027 tam zamanlı staja (İME) uygun." />
     <meta name="author" content="Ferhat Baydır" />
-    
-    <meta property="og:title" content="Ferhat Baydır — Network Engineer Intern Candidate" />
-    <meta property="og:description" content="Network Engineer Intern Candidate | Computer Engineering Student | Python Network Automation" />
+    <meta name="theme-color" content="#c9d3d7" />
+    <link rel="canonical" href="https://ferhatbaydir.com.tr/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="tr_TR" />
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <meta property="og:url" content="https://ferhatbaydir.com.tr/" />
+    <meta property="og:title" content="Ferhat Baydır | Network ve IT stajyer adayı" />
+    <meta property="og:description" content="Ağ kuruyor, tekrar eden işi Python'a devrediyor. 48 port, 48 lab." />
+    <meta property="og:image" content="https://ferhatbaydir.com.tr/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ferhat Baydır",
+        "url": "https://ferhatbaydir.com.tr/",
+        "jobTitle": "Network ve IT stajyer adayı",
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "Manisa Celal Bayar Üniversitesi" },
+        "sameAs": [
+          "https://www.linkedin.com/in/ferhat-bayd%C4%B1r/",
+          "https://github.com/Ferhtbydr269",
+          "https://www.instagram.com/networkhayaleti"
+        ]
+      }
+    </script>
+    <script>
+      // İlk boyamadan önce: ışık kapalı mı bırakılmıştı?
+      try { if (localStorage.getItem('isik') === 'kapali') document.documentElement.dataset.isik = 'kapali' } catch {}
+    </script>
+    <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <a class="atla" href="#kim">İçeriğe geç</a>
+
+    <header class="ust">
+      <a class="ust-ad" href="#giris">Ferhat Baydır</a>
+      <nav aria-label="Bölümler">
+        <a href="#lab">Ağ</a>
+        <a href="#otomasyon">Otomasyon</a>
+        <a href="#isler">İşler</a>
+        <a href="#deneyim">Deneyim</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+      <button class="isik" type="button" aria-pressed="false">
+        <span class="isik-yazi">Işığı kapat</span>
+        <span class="anahtar" aria-hidden="true"><i></i></span>
+      </button>
+    </header>
+
+    <div id="sayfa">
+      <canvas id="sahne" aria-hidden="true"></canvas>
+
+      <main>
+        <section id="giris" class="giris">
+          <div class="ad-yeri" data-slot="name" aria-hidden="true"></div>
+          <div class="giris-alt ust-katman">
+            <h1>Ferhat Baydır</h1>
+            <p class="giris-soz">Ağ kuruyorum, tekrar eden işi Python’a devrediyorum. Kurumsal bir network ya da IT ekibinde staj arıyorum.</p>
+            <p class="musait">Şubat–Haziran 2027’de tam zamanlı çalışabilirim (İşletmede Mesleki Eğitim).</p>
+            <p class="eylem">
+              <a class="dugme" href="/Ferhat_Baydir_CV.pdf" download>CV’yi indir</a>
+              <a class="dugme bos" href="#iletisim">Bana yaz</a>
+            </p>
+          </div>
+          <i data-wp="a" style="--x:94;--y:47;--mx:90;--my:31"></i>
+          <i data-wp="a" class="rulo" style="--mx:73.9;--my:45.4"></i>
+          <i data-wp="a" class="rulo" style="--mx:69.5;--my:50.7"></i>
+          <i data-wp="a" class="rulo" style="--mx:58.1;--my:53.0"></i>
+          <i data-wp="a" class="rulo" style="--mx:46.3;--my:50.8"></i>
+          <i data-wp="a" class="rulo" style="--mx:41.2;--my:45.3"></i>
+          <i data-wp="a" class="rulo" style="--mx:46.0;--my:39.6"></i>
+          <i data-wp="a" class="rulo" style="--mx:58.3;--my:37.2"></i>
+          <i data-wp="a" class="rulo" style="--mx:71.0;--my:39.4"></i>
+          <i data-wp="a" class="rulo" style="--mx:76.6;--my:45.2"></i>
+          <i data-wp="a" class="rulo" style="--mx:71.5;--my:51.2"></i>
+          <i data-wp="a" class="rulo" style="--mx:58.5;--my:53.8"></i>
+          <i data-wp="a" class="rulo" style="--mx:45.1;--my:51.4"></i>
+          <i data-wp="a" class="rulo" style="--mx:39.3;--my:45.2"></i>
+          <i data-wp="a" class="rulo" style="--mx:44.8;--my:38.7"></i>
+          <i data-wp="a" class="rulo" style="--mx:58.7;--my:35.9"></i>
+          <i data-wp="a" class="rulo" style="--mx:73.0;--my:38.5"></i>
+          <i data-wp="a" class="rulo" style="--mx:79.2;--my:45.1"></i>
+          <i data-wp="a" style="--x:95.5;--y:63;--mx:95;--my:60"></i>
+          <i data-wp="a" style="--x:82;--y:71;--mx:95;--my:68"></i>
+          <i data-wp="a" style="--x:66;--y:76;--mx:95;--my:74"></i>
+          <i data-wp="a" style="--x:64;--y:89;--mx:95;--my:84"></i>
+          <i data-wp="a" style="--x:76;--y:97;--mx:95;--my:92"></i>
+        </section>
+
+        <section id="kim" class="kim">
+          <div class="dar kim-izgara">
+            <div class="ust-katman kim-metin">
+              <h2>Uygulamayı yazıyorum, arkasındaki sunucuyu kuruyorum, paketin hangi kablodan geçtiğini de biliyorum.</h2>
+              <p>Manisa Celal Bayar Üniversitesi’nde bilgisayar mühendisliği 4. sınıftayım. Hedefim kurumsal bir ekipte gerçek altyapıya katkı vermek.</p>
+              <p>Okul dışında CCNA müfredatını lab lab çalıştım, kendi yayın sistemimi kurdum, yerel işletmelere web siteleri teslim ettim. TEKNOFEST’te 2025’te ve 2026’da iki ayrı yarışmada finale kaldım.</p>
+            </div>
+            <figure class="foto">
+              <img src="/img/teknofest.webp" width="1100" height="1242" alt="Ferhat Baydır, TEKNOFEST Yapay Zekâ Film Yarışması sahnesinin önünde" />
+              <figcaption class="ust-katman">TEKNOFEST 2025, Yapay Zekâ Film Yarışması finali</figcaption>
+            </figure>
+          </div>
+          <i data-wp="a" style="--x:93;--y:9;--mx:95;--my:20"></i>
+          <i data-wp="a" style="--x:96.5;--y:34;--mx:95;--my:40"></i>
+          <i data-wp="a" style="--x:88;--y:60;--mx:88;--my:57"></i>
+          <i data-wp="a" style="--x:55;--y:80;--mx:40;--my:64"></i>
+          <i data-wp="a" style="--x:28;--y:88;--mx:6;--my:78"></i>
+          <i data-wp="a" style="--x:11;--y:97;--mx:4;--my:94"></i>
+        </section>
+
+        <section id="lab" class="lab">
+          <div class="dar">
+            <div class="ust-katman bas">
+              <h2>48 port, 48 lab</h2>
+              <p>CCNA 200-301 müfredatını Packet Tracer’da 48 lab ile çalıştım. Bir konu seçin, switch’in ışıkları onu anlatsın.</p>
+            </div>
+            <div class="switch-yeri" data-slot="switch" role="img" aria-label="48 portlu bir switch. Port ışıkları seçilen ağ konusunu canlandırıyor."></div>
+            <div class="ust-katman konular">
+              <div class="konu-dugmeler" role="group" aria-label="Lab konuları">
+                <button type="button" data-show="vlan">VLAN</button>
+                <button type="button" data-show="stp">STP / RSTP</button>
+                <button type="button" data-show="etherchannel">EtherChannel</button>
+                <button type="button" data-show="ospf">OSPF</button>
+                <button type="button" data-show="hsrp">HSRP</button>
+                <button type="button" data-show="dhcp">DHCP Snooping</button>
+                <button type="button" data-show="dai">Dynamic ARP Inspection</button>
+                <button type="button" data-show="gre">GRE tüneli</button>
+                <button type="button" data-show="wlan">Wireless LAN</button>
+              </div>
+              <p class="konu-anlat" aria-live="polite">Işıklar şu an sıradan trafiği gösteriyor. Hepsi önce turuncu yandı, sonra yeşile döndü; STP’yi bilen nedenini bilir.</p>
+            </div>
+          </div>
+          <i data-wp="b" style="--x:95.5;--y:78;--mx:95;--my:78"></i>
+          <i data-wp="b" style="--x:93;--y:92;--mx:95;--my:94"></i>
+        </section>
+
+        <section id="fabrika" class="fabrika">
+          <div class="dar">
+            <div class="ust-katman bas">
+              <h2>Ofisten üretime kestirme yol yok</h2>
+              <p>Akıllı fabrika için tasarladığım IT/OT ağı Purdue modeline dayanıyor. Ofis, IDMZ, üretim ve yönetim ayrı VLAN’larda; aralarındaki trafik Layer 3 core switch’ten ve Cisco ASA güvenlik duvarından geçiyor.</p>
+            </div>
+            <div class="fabrika-yeri" data-slot="factory" role="img" aria-label="Fabrika ağının maketi: ofis, IDMZ, yönetim ve üretim bölgeleri ortadaki core switch ile güvenlik duvarına bağlı."></div>
+            <form class="ust-katman paket">
+              <fieldset>
+                <legend>Paket nereden çıksın?</legend>
+                <label><input type="radio" name="kaynak" value="ofis" checked /><span>Ofis</span></label>
+                <label><input type="radio" name="kaynak" value="idmz" /><span>IDMZ</span></label>
+                <label><input type="radio" name="kaynak" value="uretim" /><span>Üretim</span></label>
+                <label><input type="radio" name="kaynak" value="yonetim" /><span>Yönetim</span></label>
+              </fieldset>
+              <fieldset>
+                <legend>Nereye gitsin?</legend>
+                <label><input type="radio" name="hedef" value="ofis" /><span>Ofis</span></label>
+                <label><input type="radio" name="hedef" value="idmz" /><span>IDMZ</span></label>
+                <label><input type="radio" name="hedef" value="uretim" checked /><span>Üretim</span></label>
+                <label><input type="radio" name="hedef" value="yonetim" /><span>Yönetim</span></label>
+              </fieldset>
+              <button class="dugme" type="submit">Paketi gönder</button>
+              <p class="paket-sonuc" aria-live="polite">Ofisten üretime bir paket yollayın, nerede durduğunu görün.</p>
+            </form>
+            <p class="ust-katman not">Maket, projedeki bölge mantığının sadeleştirilmiş hâli. Projenin kendisi Packet Tracer’da: izinli VLAN’larla sınırlı trunk’lar, DHCP ve IP adres planı dahil.</p>
+          </div>
+          <i data-wp="b" style="--x:70;--y:3;--mx:60;--my:1.5"></i>
+          <i data-wp="b" style="--x:30;--y:2;--mx:12;--my:2.5"></i>
+          <i data-wp="b" style="--x:5;--y:14;--mx:3.8;--my:12"></i>
+          <i data-wp="b" style="--x:5;--y:50;--mx:3.8;--my:50"></i>
+          <i data-wp="b" style="--x:5;--y:88;--mx:3.8;--my:90"></i>
+        </section>
+
+        <section id="otomasyon" class="otomasyon">
+          <div class="dar">
+            <div class="ust-katman bas">
+              <h2>Bilgisayarım kapalı, yayın yine çıkıyor</h2>
+              <p>Üç Instagram hesabının paylaşımlarını kendi kurduğum sistem yapıyor. Tetiği Cloudflare Worker çekiyor, o susarsa GitHub Actions devralıyor. Bir şeyi bozun, sistemin ne yaptığına bakın.</p>
+            </div>
+            <div class="ust-katman duzenek">
+              <div class="salterler" role="group" aria-label="Arıza çıkar">
+                <label class="salter"><input type="checkbox" data-salter="pc" /><span class="anahtar" aria-hidden="true"><i></i></span><span><b>Bilgisayarım</b><small></small></span></label>
+                <label class="salter"><input type="checkbox" data-salter="worker" checked /><span class="anahtar" aria-hidden="true"><i></i></span><span><b>Cloudflare Worker</b><small></small></span></label>
+                <label class="salter"><input type="checkbox" data-salter="api" checked /><span class="anahtar" aria-hidden="true"><i></i></span><span><b>Meta Graph API</b><small></small></span></label>
+                <button class="dugme" type="button" id="calistir">Yayın saatini getir</button>
+              </div>
+              <ol class="hat" aria-label="Yayın hattı">
+                <li data-adim="tetik"><b>Tetik</b><span>Worker cron’u</span></li>
+                <li data-adim="medya"><b>Medya</b><span>Cloudflare R2</span></li>
+                <li data-adim="istek"><b>İstek</b><span>Graph API</span></li>
+                <li data-adim="yayin"><b>Yayın</b><span>3 hesap</span></li>
+              </ol>
+              <ol class="kayit" aria-live="polite" aria-label="Olay kaydı">
+                <li>Bekliyor. Yayın saatini getirince hat çalışır.</li>
+              </ol>
+            </div>
+            <div class="ust-katman ikili">
+              <div>
+                <h3><a href="https://www.instagram.com/networkhayaleti" target="_blank" rel="noopener">@networkhayaleti</a></h3>
+                <p>CCNA ve IT konularını anlattığım hesap. Yaklaşık 6 bin kişi takip ediyor, yayınları da yukarıdaki sistem yapıyor.</p>
+              </div>
+              <div>
+                <h3>Video üretim hattı</h3>
+                <p>Kare kare HTML render, ElevenLabs ile seslendirme, Whisper ile altyazı zamanlaması, görsel lisans kontrolü. Playwright ve ffmpeg üzerinde çalışıyor.</p>
+              </div>
+              <div>
+                <h3>Claude Code ile ajan iş akışları</h3>
+                <p>Video üretimi, CCNA içerik serileri ve token verimliliği için beş özel skill yazdım. Seriler paralel oturumlarda, ortak hafızayla üretiliyor.</p>
+              </div>
+            </div>
+          </div>
+          <i data-wp="b" style="--x:12;--y:3;--mx:30;--my:1.6"></i>
+          <i data-wp="b" style="--x:60;--y:3;--mx:80;--my:2.2"></i>
+          <i data-wp="b" style="--x:93.5;--y:9;--mx:95;--my:8"></i>
+          <i data-wp="b" style="--x:95.2;--y:50;--mx:95;--my:50"></i>
+          <i data-wp="b" style="--x:95;--y:92;--mx:95;--my:93"></i>
+        </section>
+
+        <section id="isler" class="isler">
+          <div class="dar">
+            <div class="ust-katman bas">
+              <h2>Yaptığım işler</h2>
+            </div>
+
+            <article class="is genis">
+              <a class="ekran" href="https://agrishield-ten.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img loading="lazy" src="/img/agri.webp" width="1280" height="800" alt="" /></a>
+              <div class="ust-katman">
+                <h3>AgriShield</h3>
+                <p>Kuraklık sigortasını başvurusuz ödeyen sistem. Uydu, köy istasyonu ve meteorolojiden ikisi kuraklığı doğrularsa ödeme talimatı, kanıtıyla birlikte üretiliyor. 1991’den bugüne ERA5 iklim verisiyle geriye dönük test edildi.</p>
+                <p class="kunye">TEKNOFEST 2026 Finansal Teknolojiler finalisti, takım projesi. Next.js, Prisma, Three.js, ESP32.</p>
+                <p class="baglar"><a href="https://agrishield-ten.vercel.app" target="_blank" rel="noopener">Siteyi aç</a><a href="https://github.com/Ferhtbydr269/agrishield-web" target="_blank" rel="noopener">Kodu gör</a></p>
+              </div>
+            </article>
+
+            <div class="isler-ikili">
+              <article class="is">
+                <a class="ekran" href="https://sevmado.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img loading="lazy" src="/img/sevmado.webp" width="1280" height="800" alt="" /></a>
+                <div class="ust-katman">
+                  <h3>SEVMADO</h3>
+                  <p>Uçtan uca e-ticaret. iyzico 3D Secure ödeme, tutarın sunucuda doğrulanması, 12 tabloda satır düzeyi güvenlik.</p>
+                  <p class="kunye">Next.js, Supabase, PostgreSQL</p>
+                  <p class="baglar"><a href="https://sevmado.vercel.app" target="_blank" rel="noopener">Siteyi aç</a></p>
+                </div>
+              </article>
+              <article class="is">
+                <a class="ekran" href="https://qrmenum-chi.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img loading="lazy" src="/img/menum.webp" width="1280" height="800" alt="" /></a>
+                <div class="ust-katman">
+                  <h3>MenümCepte</h3>
+                  <p>Restoran kaydolur, menüsü kendi adresinde yayına girer. Müşteri QR okutur, üye olmadan görür. Her restoranın verisi diğerinden yalıtılmış.</p>
+                  <p class="kunye">Next.js, Supabase, RLS</p>
+                  <p class="baglar"><a href="https://qrmenum-chi.vercel.app" target="_blank" rel="noopener">Siteyi aç</a></p>
+                </div>
+              </article>
+              <article class="is">
+                <a class="ekran" href="https://vuslatapp.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img loading="lazy" src="/img/vuslat.webp" width="1280" height="800" alt="" /></a>
+                <div class="ust-katman">
+                  <h3>Vuslat</h3>
+                  <p>Çiftler için iOS ve Android uygulaması. Zamanı gelince açılan mektuplar, şehir haritası ve ortak hikâyeyi PDF kitaba dönüştürme.</p>
+                  <p class="kunye">Expo, React Native, Supabase</p>
+                  <p class="baglar"><a href="https://vuslatapp.vercel.app" target="_blank" rel="noopener">Tanıtımı aç</a></p>
+                </div>
+              </article>
+              <article class="is">
+                <a class="ekran" href="https://pusula-eta.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img loading="lazy" src="/img/pusula.webp" width="1280" height="800" alt="" /></a>
+                <div class="ust-katman">
+                  <h3>Pusula</h3>
+                  <p>Haftayı tek sayfada tutan planlayıcı. Görevlerin erteleme hakkı sınırlı; ertelemek bedava olmayınca iş bitiyor.</p>
+                  <p class="kunye">Next.js, Firebase Auth, Firestore</p>
+                  <p class="baglar"><a href="https://pusula-eta.vercel.app" target="_blank" rel="noopener">Siteyi aç</a><a href="https://github.com/Ferhtbydr269/pusula" target="_blank" rel="noopener">Kodu gör</a></p>
+                </div>
+              </article>
+            </div>
+
+            <h3 class="ust-katman ara">Yerel işletmelere teslim ettiklerim</h3>
+            <div class="isler-uclu">
+              <article class="is"><a class="ekran" href="https://duru-temizlik.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="/img/duru.webp" width="1280" height="800" alt="Duru Temizlik ana sayfası" /></a><p class="ust-katman"><b>Duru Temizlik</b>, İstanbul. 44 sayfa ve galeri yönetim paneli.</p></article>
+              <article class="is"><a class="ekran" href="https://bursa-pinar-temizlik.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="/img/pinar.webp" width="1280" height="800" alt="Bursa Pınar Temizlik ana sayfası" /></a><p class="ust-katman"><b>Bursa Pınar Temizlik</b>, Bursa. Anlık fiyat hesaplama aracı.</p></article>
+              <article class="is"><a class="ekran" href="https://alestailaclama.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="/img/alesta.webp" width="1280" height="800" alt="ALESTA İlaçlama ana sayfası" /></a><p class="ust-katman"><b>ALESTA İlaçlama</b>, Bursa. Kurumsal tanıtım sitesi.</p></article>
+            </div>
+
+            <h3 class="ust-katman ara">Diğer projeler</h3>
+            <ul class="ust-katman digerleri">
+              <li><a href="https://github.com/Ferhtbydr269/fastApp" target="_blank" rel="noopener">EduFast</a> Öğrenci ve öğretmen rollü eğitim API’si, FastAPI ve JWT</li>
+              <li><a href="https://github.com/Ferhtbydr269/Linka_social_platform" target="_blank" rel="noopener">Linka</a> Django ile sosyal medya platformu</li>
+              <li><a href="https://github.com/Ferhtbydr269/oxford3000-gorsel" target="_blank" rel="noopener">Oxford 3000 Görsel</a> Kelimeyi cümle içinde, görseliyle öğreten uygulama</li>
+              <li><a href="https://github.com/Ferhtbydr269/GetTicket_Events_Django" target="_blank" rel="noopener">GetTicket Events</a> Etkinlik ve bilet rezervasyonu, Django</li>
+              <li><a href="https://staj-rehber-sitesi.vercel.app" target="_blank" rel="noopener">Veri Merkezi Staj Rehberi</a> İzmir, Bursa ve Manisa için firma rehberi</li>
+            </ul>
+          </div>
+          <i data-wp="b" style="--x:80;--y:.3;--mx:80;--my:.7"></i>
+          <i data-wp="b" style="--x:40;--y:.7;--mx:20;--my:.9"></i>
+          <i data-wp="b" style="--x:5.6;--y:5;--mx:3.8;--my:3"></i>
+          <i data-wp="b" style="--x:5;--y:26;--mx:3.8;--my:20"></i>
+          <i data-wp="b" style="--x:5;--y:50;--mx:3.8;--my:50"></i>
+          <i data-wp="b" style="--x:5;--y:75;--mx:3.8;--my:80"></i>
+          <i data-wp="b" style="--x:5;--y:97;--mx:3.8;--my:98"></i>
+        </section>
+
+        <section id="deneyim" class="deneyim">
+          <div class="dar deneyim-izgara">
+            <div class="ust-katman">
+              <h2>Çalıştığım yerler</h2>
+              <ol class="yerler">
+                <li>
+                  <h3>Yazılım stajyeri, ENM Digital</h3>
+                  <p class="kunye">Manisa. Temmuz 2025, 20 iş günü</p>
+                  <p>React ile Motivex web sitesini geliştirdim, JWT ve korumalı sayfa yapısını kurdum. QR kodlu gerçek zamanlı yoklama sisteminde React, Django REST ve PostgreSQL ile çalıştım; servisleri Docker Compose ile ayağa kaldırdım.</p>
+                </li>
+                <li>
+                  <h3>Stajyer ve proje asistanı, Manisa CBÜ Proje Koordinasyon Merkezi</h3>
+                  <p class="kunye">1 yıl, tamamlandı</p>
+                  <p>Araştırma merkezindeki yazılım ve veri projelerine destek verdim, veri analizi ve raporlama yaptım.</p>
+                </li>
+                <li>
+                  <h3>Serbest web ve dijital pazarlama</h3>
+                  <p class="kunye">Devam ediyor</p>
+                  <p>Yerel işletmelere Next.js ile kurumsal siteler teslim ettim. Google Ads ve Meta Ads kampanyalarını kurup A/B testi, bütçe ve performans takibiyle iyileştirdim.</p>
+                </li>
+              </ol>
+              <h2 class="okul">Okuduğum yer</h2>
+              <h3>Bilgisayar mühendisliği, Manisa Celal Bayar Üniversitesi</h3>
+              <p class="kunye">2022’den beri, 4. sınıf</p>
+              <p>Bilgisayar ağları, işletim sistemleri, mikroişlemciler, veri yapıları. İngilizce hazırlığı 80/100 ile bitirdim, seviyem B2.</p>
+            </div>
+            <figure class="foto yatik">
+              <img loading="lazy" src="/img/is.webp" width="1000" height="1058" alt="Ferhat Baydır masa başında, dizüstü bilgisayarda çalışırken" />
+            </figure>
+          </div>
+          <i data-wp="b" style="--x:20;--y:2;--mx:30;--my:1"></i>
+          <i data-wp="b" style="--x:58;--y:4;--mx:70;--my:1.6"></i>
+          <i data-wp="b" style="--x:86;--y:13;--mx:95;--my:6"></i>
+          <i data-wp="b" style="--x:95.2;--y:42;--mx:95;--my:40"></i>
+          <i data-wp="b" style="--x:95;--y:90;--mx:95;--my:95"></i>
+        </section>
+
+        <section id="belgeler" class="belgeler">
+          <div class="dar ust-katman">
+            <h2>Kullandıklarım</h2>
+            <dl class="araclar">
+              <div><dt>Ağ</dt><dd>TCP/IP, VLAN, STP/RSTP, EtherChannel, Inter-VLAN Routing, OSPF, EIGRP, HSRP, DHCP, DNS, NAT, ACL, DHCP Snooping, Dynamic ARP Inspection, GRE, Wireless LAN</dd></div>
+              <div><dt>Ağ araçları</dt><dd>Cisco IOS CLI, Packet Tracer, GNS3, Wireshark, Nmap, pfSense, Cisco ASA</dd></div>
+              <div><dt>Otomasyon ve bulut</dt><dd>Python, Netmiko, Paramiko, Bash, PowerShell, GitHub Actions, Cloudflare Workers ve R2, Docker</dd></div>
+              <div><dt>Backend</dt><dd>Django, Django REST, Flask, FastAPI, Node.js, PostgreSQL, JWT, REST API</dd></div>
+              <div><dt>Yapay zekâ araçları</dt><dd>Claude Code, ElevenLabs, Whisper, Playwright, ffmpeg</dd></div>
+            </dl>
+
+            <h2>Belgeler</h2>
+            <table class="belge-tablo">
+              <tbody>
+                <tr><td>TEKNOFEST 2026 Finansal Teknolojiler, finalist</td><td>AgriShield takımı, Şanlıurfa</td><td>2026</td></tr>
+                <tr><td><a href="/sertifikalar/TEKNOFEST_Yapay_Zeka_Film_Yarismasi_Finalist.pdf" target="_blank">TEKNOFEST Yapay Zekâ Film Yarışması, finalist</a></td><td>TEKNOFEST</td><td>2025</td></tr>
+                <tr><td><a href="/sertifikalar/Ileri_Seviye_Python_Programlama_Dili_Sertifika.pdf" target="_blank">İleri Seviye Python Programlama</a></td><td>BTK Akademi</td><td>Ekim 2025</td></tr>
+                <tr><td><a href="/sertifikalar/Mobil_Guvenlik_ve_Sizma_Teknikleri_Sertifika.pdf" target="_blank">Mobil Güvenlik ve Sızma Teknikleri</a></td><td>BTK Akademi</td><td>Temmuz 2025</td></tr>
+                <tr><td><a href="/sertifikalar/Uygulamali_Sizma_Testi_Sertifika.pdf" target="_blank">Uygulamalı Sızma Testi</a></td><td>BTK Akademi</td><td>Temmuz 2025</td></tr>
+                <tr><td><a href="/sertifikalar/Guvenli_Yazilim_Gelistirme_Sertifika.pdf" target="_blank">Güvenli Yazılım Geliştirme</a></td><td>BTK Akademi</td><td>Temmuz 2025</td></tr>
+                <tr><td><a href="/sertifikalar/CurioSpace_Katilimci_Sertifikasi.pdf" target="_blank">CurioSpace, Doğadan Evrenin Derinliklerine</a></td><td>Manisa İl Milli Eğitim</td><td>Ekim 2024</td></tr>
+                <tr><td><a href="/sertifikalar/Kotlin_Programlama_Dili_Sertifika.pdf" target="_blank">Kotlin Programlama Dili</a></td><td>BTK Akademi</td><td>Eylül 2024</td></tr>
+                <tr><td><a href="/sertifikalar/Angelman_Sertifika.pdf" target="_blank">Çocuklarda Angelman Sendromu: Sensiz AS’la</a></td><td>Yunusemre İlçe Milli Eğitim</td><td>Eylül 2024</td></tr>
+              </tbody>
+            </table>
+            <p class="suren">Şu an çalıştıklarım: Cisco CCNA Introduction to Networks ve Fortinet NSE 1–2–3. Sırada Huawei HCIA-Datacom var.</p>
+          </div>
+          <i data-wp="b" style="--x:95.2;--y:22;--mx:95;--my:30"></i>
+          <i data-wp="b" style="--x:95;--y:60;--mx:95;--my:70"></i>
+          <i data-wp="b" style="--x:95;--y:92;--mx:95;--my:97"></i>
+        </section>
+
+        <section id="iletisim" class="iletisim">
+          <div class="dar iletisim-izgara">
+            <div class="ust-katman">
+              <h2>Kablo takılı, sıra sizde.</h2>
+              <p>Ekibinizde Şubat–Haziran 2027 için bir staj yeri varsa ya da yalnızca ağ konuşmak isterseniz yazın.</p>
+              <p class="posta"><a href="mailto:ferhatbaydir7@gmail.com">ferhatbaydir7<wbr />@gmail.com</a></p>
+              <p class="eylem">
+                <button class="dugme" type="button" id="kopyala">Adresi kopyala</button>
+                <a class="dugme bos" href="/Ferhat_Baydir_CV.pdf" download>CV’yi indir</a>
+              </p>
+              <ul class="aglar">
+                <li><a href="https://www.linkedin.com/in/ferhat-bayd%C4%B1r/" target="_blank" rel="noopener">LinkedIn</a></li>
+                <li><a href="https://github.com/Ferhtbydr269" target="_blank" rel="noopener">GitHub</a></li>
+                <li><a href="https://www.instagram.com/networkhayaleti" target="_blank" rel="noopener">Instagram</a></li>
+              </ul>
+              <p class="kunye">Bursa ve Manisa</p>
+            </div>
+            <div class="priz-yeri" data-slot="jack" aria-hidden="true"></div>
+          </div>
+          <i data-wp="b" style="--x:91;--y:9;--mx:90;--my:2"></i>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
